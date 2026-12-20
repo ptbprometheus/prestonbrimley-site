@@ -1,8 +1,2 @@
 [build]
   publish = "."
-
-[[redirects]]
-  from = "https://prestonbrimley.com/*"
-  to = "https://www.prestonbrimley.com/:splat"
-  status = 301
-  force = true
