@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preston Brimley | Leadership & culture in finance</title>
+<meta name="description" content="Preston Brimley helps leaders in banking, credit unions, payments and fintech build cultures people trust.">
+<meta property="og:title" content="Preston Brimley | Leadership & culture in finance">
+<meta property="og:description" content="Preston Brimley helps leaders in banking, credit unions, payments and fintech build cultures people trust.">
+<meta property="og:image" content="https://prestonbrimley.com/assets/headshot-smile.jpg">
+<link rel="icon" href="/assets/turtle.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Questrial&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* The public front door: the same deep-water hero as the full site, the turtle as the one bold thing, and a quiet, clear way in. */
+:root{--deep:#14123d;--navy:#262262;--sage:#939d7e;--cy:#00aae9;--mg:#d92d8a;--or:#e16e38;--bg:#fbfbf8}
+*{box-sizing:border-box;min-width:0}
+body{min-height:100vh;min-height:100dvh;margin:0;font:17px/1.65 Figtree,system-ui,sans-serif;color:#fff;background:var(--bg);display:flex;flex-direction:column;overflow-x:clip}
+h1{font-family:Questrial,"Century Gothic",sans-serif;font-weight:400;line-height:1.06;letter-spacing:-.01em;font-size:clamp(40px,6vw,70px);margin:0 0 20px;max-width:13ch}
+p{margin:0 0 1em;max-width:52ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
+.ocean{flex:1 0 auto;position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(120% 80% at 75% 10%,#3b379a 0%,transparent 55%),radial-gradient(90% 70% at 10% 100%,#1f6a8a55 0%,transparent 60%),linear-gradient(170deg,#2b2775 0%,#1c1a55 45%,#14123d 100%)}
+.ocean::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(105deg,transparent 0 80px,rgb(255 255 255/.025) 80px 140px,transparent 140px 260px);mask:linear-gradient(#000,transparent 75%)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+.top{padding-top:28px}
+.top img{height:38px;display:block}
+.main{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center;padding-block:clamp(40px,7vh,80px) clamp(130px,16vh,180px)}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.6;color:#dcdbf2}
+.door{margin-top:30px;max-width:460px;padding:26px;border-radius:22px;background:rgb(255 255 255/.07);border:1px solid rgb(255 255 255/.14);box-shadow:0 30px 60px -30px rgb(5 4 30/.7);backdrop-filter:blur(8px)}
+.door label{display:block;font-weight:600;margin-bottom:4px}
+.door .hint{font-size:15px;color:#c9c8e6;margin:0 0 14px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row input{flex:1 1 200px;min-height:52px;padding:0 18px;border-radius:999px;border:1.5px solid rgb(255 255 255/.3);background:rgb(10 9 40/.35);color:#fff;font:500 17px Figtree,system-ui,sans-serif}
+.row input:focus{border-color:var(--cy);outline:none;box-shadow:0 0 0 3px rgb(0 170 233/.35)}
+.row button{min-height:52px;padding:0 26px;border:0;border-radius:999px;background:var(--mg);color:#fff;font:600 16px Figtree,system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 24px -10px rgb(217 45 138/.8);transition:transform .2s}
+.row button:hover{transform:translateY(-2px)}
+.err{display:none;margin:14px 0 0;padding:10px 14px;border-radius:12px;background:rgb(225 110 56/.18);border:1px solid rgb(225 110 56/.5);color:#ffd9c7;font-size:15px}
+.err.on{display:block}
+.reach{margin-top:26px;color:#c9c8e6;font-size:15px}
+.reach p{margin:0 0 10px}
+.links{display:flex;gap:10px;flex-wrap:wrap}
+.links a{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 16px;border-radius:999px;background:rgb(255 255 255/.08);border:1px solid rgb(255 255 255/.16);text-decoration:none;color:#fff;font-weight:500;font-size:15px}
+.links a:hover{background:rgb(255 255 255/.14)}
+.sea{position:relative;aspect-ratio:1;width:100%;max-width:460px;justify-self:center}
+.sea::before{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle at 50% 45%,rgb(0 170 233/.35),rgb(217 45 138/.12) 45%,transparent 70%);filter:blur(10px)}
+.ring{position:absolute;border-radius:50%;border:1px solid rgb(255 255 255/.12)}
+.sea img{position:absolute;left:19%;top:18%;width:62%;filter:drop-shadow(0 30px 40px rgb(5 4 30/.55));animation:swim 7s ease-in-out infinite}
+.b{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgb(255 255 255/.7),rgb(255 255 255/.08) 60%);animation:swim 5s ease-in-out infinite}
+.waves{position:absolute;left:0;right:0;bottom:-1px;height:clamp(70px,9vw,130px);pointer-events:none}
+.waves svg{position:absolute;bottom:0;left:0;width:200%;height:100%;animation:drift linear infinite}
+.waves svg:nth-child(1){animation-duration:26s;opacity:.25}.waves svg:nth-child(2){animation-duration:18s;animation-direction:reverse;opacity:.4;height:85%}.waves svg:nth-child(3){animation-duration:34s;height:62%}
+@keyframes drift{to{transform:translateX(-50%)}}
+@keyframes swim{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-14px) rotate(2deg)}}
+.legal{color:#5b5a78;font-size:14px}
+.legal .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:18px 22px}
+@media(max-width:860px){.main{grid-template-columns:1fr;gap:8px;padding-top:24px}.sea{max-width:240px;order:-1}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="wv" d="M0 60C180 20 360 20 540 55S900 100 1080 70 1260 20 1440 55 1800 100 1980 70 2340 20 2520 55 2700 95 2880 60V160H0Z"/></defs></svg>
+<main class="ocean">
+ <div class="wrap top"><img src="/assets/logo-white.png" alt="Preston Brimley"></div>
+ <div class="wrap main">
+  <div>
+   <h1>Thinking deeply. Leading intentionally.</h1>
+   <p class="lead">I’m Preston Brimley. I help leaders in banking, payments and fintech build cultures people trust. The full site is open by invitation for now.</p>
+   <form class="door" method="post" action="/enter-site">
+    <label for="pw">Password</label>
+    <p class="hint">If I’ve shared a password with you, enter it to come in.</p>
+    <input type="hidden" name="next" id="next" value="/">
+    <div class="row">
+     <input id="pw" name="password" type="password" autocomplete="current-password" required aria-describedby="err">
+     <button type="submit">Enter site</button>
+    </div>
+    <p class="err" id="err" role="alert">That password didn’t work. Check it and try again, or ask Preston for a current one.</p>
+   </form>
+   <div class="reach">
+    <p>Don’t have one yet? Reach me directly.</p>
+    <div class="links">
+     <a href="https://www.instagram.com/prestonbrimley/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>@prestonbrimley</a>
+     <a href="mailto:preston@prestonbrimley.com"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>preston@prestonbrimley.com</a>
+    </div>
+   </div>
+  </div>
+  <div class="sea" aria-hidden="true">
+   <span class="ring" style="inset:0"></span><span class="ring" style="inset:12%"></span><span class="ring" style="inset:24%;border-color:rgb(255 255 255/.07)"></span>
+   <img src="/assets/turtle.png" alt="">
+   <span class="b" style="width:16px;height:16px;left:12%;top:24%;animation-delay:-1s"></span><span class="b" style="width:10px;height:10px;left:84%;top:16%;animation-delay:-3s"></span><span class="b" style="width:22px;height:22px;left:80%;top:72%"></span><span class="b" style="width:8px;height:8px;left:20%;top:80%;animation-delay:-2s"></span>
+  </div>
+ </div>
+ <div class="waves"><svg viewBox="0 0 2880 160" preserveAspectRatio="none"><use href="#wv" fill="#00aae9"/></svg><svg viewBox="0 0 2880 160" preserveAspectRatio="none"><use href="#wv" fill="#939d7e"/></svg><svg viewBox="0 0 2880 160" preserveAspectRatio="none"><use href="#wv" fill="#fbfbf8"/></svg></div>
+</main>
+<footer class="legal"><div class="wrap"><span>© 2026 PTB Group, DBA Preston Brimley. All rights reserved.</span><span>Sandy, Utah</span></div></footer>
+<script>
+(function(){
+  var u=new URL(location.href);
+  if(u.searchParams.get('denied')){document.getElementById('err').classList.add('on');u.searchParams.delete('denied');}
+  var path=u.pathname.indexOf('/gate')===0?'/':u.pathname+u.search;
+  document.getElementById('next').value=path;
+  history.replaceState(null,'',u.pathname+u.search+u.hash);
+})();
+</script>
+</body>
+</html>
