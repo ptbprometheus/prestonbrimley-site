@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond the Bio | Preston Brimley</title>
+<meta name="description" content="Everyday Preston, Fuel for Thought, and core values.">
+<meta property="og:title" content="Beyond the Bio | Preston Brimley">
+<meta property="og:description" content="Everyday Preston, Fuel for Thought, and core values.">
+<meta property="og:image" content="https://www.prestonbrimley.com/assets/headshot-smile.jpg">
+<link rel="icon" href="/assets/turtle.png">
+<link rel="canonical" href="https://www.prestonbrimley.com/beyond-the-bio/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Questrial&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: the sea turtle is the brand, so the site is the ocean it swims in. Deep navy water, sand-light pages, sea-glass sage, shell colours as small sharp accents. Questrial (the logo's Avant Garde feel) for display, Figtree for warm body text. One bold thing: the hero ocean with layered waves and the turtle. */
+:root{color-scheme:light dark;--deep:#14123d;--navy:#262262;--tide:#33307e;--sage:#939d7e;--sea:#dfe6d6;--cy:#00aae9;--mg:#d92d8a;--or:#e16e38;
+--bg:light-dark(#fbfbf8,#0f0e2e);--sand:light-dark(#f1f3ec,#17164a);--card:light-dark(#ffffff,#1d1c52);--ink:light-dark(#23214a,#ecebf8);--soft:light-dark(#5b5a78,#bab8d8);--line:light-dark(#e2e4dc,#2c2a66);--hd:light-dark(#262262,#ffffff);--acc:light-dark(#b81f72,#f27bb9);
+--sh:0 1px 2px rgb(38 34 98/.06),0 18px 40px -14px rgb(38 34 98/.22);--sh2:0 2px 4px rgb(38 34 98/.06),0 40px 80px -30px rgb(20 18 61/.45)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}button,input,select,textarea{font-family:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Questrial,"Century Gothic",sans-serif;font-weight:400;color:var(--hd);line-height:1.08;margin:0 0 .45em;letter-spacing:-.01em}
+h1{font-size:clamp(40px,6.2vw,72px)}h2{font-size:clamp(30px,4vw,48px)}h3{font-size:23px;line-height:1.25}
+p{margin:0 0 1em;max-width:62ch}a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.6}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:999px;background:var(--mg);color:#fff;text-decoration:none;font-weight:600;border:0;font-size:16px;cursor:pointer;box-shadow:0 10px 24px -10px rgb(217 45 138/.7);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 30px -12px rgb(217 45 138/.8)}.btn.ghost{background:rgb(255 255 255/.08);box-shadow:inset 0 0 0 1.5px rgb(255 255 255/.5);color:#fff}.btn.dark{background:var(--navy);box-shadow:0 10px 24px -10px rgb(38 34 98/.7)}
+:focus-visible{outline:3px solid var(--cy);outline-offset:3px}html{scroll-padding-top:84px}
+.ocean{position:relative;color:#fff;background:radial-gradient(120% 80% at 75% 10%,#3b379a 0%,transparent 55%),radial-gradient(90% 70% at 10% 100%,#1f6a8a55 0%,transparent 60%),linear-gradient(170deg,#2b2775 0%,#1c1a55 45%,#14123d 100%);overflow:hidden;isolation:isolate}
+.ocean h1,.ocean h2,.ocean h3{color:#fff}.ocean p{color:#dcdbf2}
+.ocean::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(105deg,transparent 0 80px,rgb(255 255 255/.025) 80px 140px,transparent 140px 260px);mask:linear-gradient(#000,transparent 75%)}
+.waves{position:absolute;left:0;right:0;bottom:-1px;height:clamp(70px,9vw,130px);pointer-events:none}
+.waves svg{position:absolute;bottom:0;left:0;width:200%;height:100%;animation:drift linear infinite}
+.waves svg:nth-child(1){animation-duration:26s;opacity:.25}.waves svg:nth-child(2){animation-duration:18s;animation-direction:reverse;opacity:.4;height:85%}.waves svg:nth-child(3){animation-duration:34s;height:62%}
+@keyframes drift{to{transform:translateX(-50%)}}
+@keyframes swim{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-14px) rotate(2deg)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><path id="wv" d="M0 60C180 20 360 20 540 55S900 100 1080 70 1260 20 1440 55 1800 100 1980 70 2340 20 2520 55 2700 95 2880 60V160H0Z"/></defs></svg>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:76px}
+.logo img{height:36px;display:block}.logo .dk{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .logo .lt{display:none}:root:not([data-theme=light]) .logo .dk{display:block}}
+:root[data-theme=dark] .logo .lt{display:none}:root[data-theme=dark] .logo .dk{display:block}
+#nav{margin-left:auto;display:flex;gap:2px;align-items:center}
+#nav a{text-decoration:none;padding:10px 13px;border-radius:999px;font-size:15px;font-weight:500;color:var(--soft)}
+#nav a:hover{color:var(--hd);background:var(--sand)}#nav a[aria-current]{color:var(--hd);background:var(--sand)}
+#nav a.ig{display:inline-flex;align-items:center;gap:8px;padding:10px;color:var(--hd)}#nav a.ig span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#nav a.cta{background:var(--navy);color:#fff;margin-left:8px;padding:11px 20px}#nav a.cta[aria-current]{background:var(--mg)}
+#menu{display:none;margin-left:auto;min-height:44px;padding:0 16px;background:var(--sand);border:0;border-radius:999px;color:var(--ink);font:600 15px Figtree,system-ui,sans-serif}
+@media(max-width:1020px){#menu{display:block}#nav{display:none;position:absolute;top:76px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:stretch;padding:10px 16px 18px;border-bottom:1px solid var(--line);box-shadow:var(--sh)}#nav.open{display:flex}#nav a{padding:14px 12px}#nav a.cta{margin:8px 0 0;justify-content:center;display:flex}#nav a.ig{padding:14px 12px}#nav a.ig span{position:static;width:auto;height:auto;clip-path:none}}
+</style>
+<header><div class="wrap">
+ <a class="logo" href="/" aria-label="Preston Brimley home"><img class="lt" src="/assets/logo-navy.png" alt="Preston Brimley"><img class="dk" src="/assets/logo-white.png" alt="Preston Brimley"></a>
+ <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+ <nav id="nav" aria-label="Main">
+  <a href="/">Home</a><a href="/meet-preston/">Meet Preston</a><a href="/consulting/">Consulting</a><a href="/work-in-motion/">Work in Motion</a><a href="/beyond-the-bio/">Beyond the Bio</a><a href="/the-loop/">The Loop</a><a class="ig" href="https://www.instagram.com/prestonbrimley/" target="_blank" rel="noopener" aria-label="Preston on Instagram, @prestonbrimley"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a class="cta" href="/contact/">Let’s connect</a>
+ </nav>
+</div></header>
+
+<main>
+<style>
+.pagehead .wrap{padding-block:clamp(56px,8vw,96px) clamp(120px,13vw,170px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
+.pagehead .kicker{font:600 16px Figtree,system-ui,sans-serif;color:var(--sage);margin-bottom:12px}
+.pagehead .mark{width:clamp(110px,14vw,170px);opacity:.9;filter:drop-shadow(0 20px 30px rgb(0 0 0/.4));animation:swim 8s ease-in-out infinite}
+@media(max-width:700px){.pagehead .mark{display:none}.pagehead .wrap{grid-template-columns:1fr}}
+.quote{font-family:Questrial;font-size:clamp(26px,3.4vw,40px);line-height:1.25;color:var(--hd);max-width:26ch;margin:0}
+</style>
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;min-height:min(720px,88vh);padding-block:64px 150px}
+.hero .motto{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.hero .motto span{padding:7px 14px;border-radius:999px;background:rgb(255 255 255/.08);border:1px solid rgb(255 255 255/.14);font-size:14px;font-weight:500;display:flex;align-items:center;gap:8px}
+.hero .motto i{width:9px;height:9px;border-radius:50%}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.sea{position:relative;aspect-ratio:1;width:100%;max-width:480px;justify-self:center}
+.sea::before{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle at 50% 45%,rgb(0 170 233/.35),rgb(217 45 138/.12) 45%,transparent 70%);filter:blur(10px)}
+.sea .ring{position:absolute;border-radius:50%;border:1px solid rgb(255 255 255/.12)}
+.sea img{position:absolute;left:19%;top:18%;width:62%;filter:drop-shadow(0 30px 40px rgb(5 4 30/.55));animation:swim 7s ease-in-out infinite}
+.sea .b{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgb(255 255 255/.7),rgb(255 255 255/.08) 60%);animation:swim 5s ease-in-out infinite}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:36px}.sea{max-width:300px;order:-1}}
+.pillars{position:relative;z-index:2;margin-top:-70px}
+.pillars .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--card);border-radius:24px;box-shadow:var(--sh2);overflow:hidden}
+.pillars .row>div{padding:36px clamp(20px,3vw,40px);position:relative}.pillars .row>div+div{border-left:1px solid var(--line)}
+.pillars h3{font-size:30px;margin-bottom:10px;display:flex;align-items:center;gap:12px}
+.hex{width:22px;height:25px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);flex:none}
+.pillars p{margin:0;color:var(--soft)}
+@media(max-width:780px){.pillars .row{grid-template-columns:1fr}.pillars .row>div+div{border-left:0;border-top:1px solid var(--line)}}
+.band{padding-block:clamp(64px,9vw,112px);position:relative}
+.sandband{background:var(--sand)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.feature{border-radius:28px;padding:clamp(28px,4vw,48px);background:linear-gradient(150deg,#a7b092,#8a9474);color:#16152f;box-shadow:var(--sh2);position:relative;overflow:hidden}
+.feature .fimg{width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:50% 25%;border:4px solid rgb(255 255 255/.7);box-shadow:0 12px 24px -10px rgb(0 0 0/.4);margin-bottom:22px;display:block}
+.feature h2{color:#16152f;font-size:clamp(24px,2.6vw,32px);line-height:1.25}.feature p{color:#25243f}
+.feature::after{content:"";position:absolute;right:-90px;bottom:-110px;width:240px;height:270px;background:rgb(255 255 255/.14);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}
+@media(max-width:860px){.tri{grid-template-columns:1fr}}
+.tile{background:var(--card);border-radius:20px;padding:30px;box-shadow:var(--sh);text-decoration:none;display:flex;flex-direction:column;gap:6px;transition:transform .25s,box-shadow .25s;border-top:4px solid var(--c)}
+.tile:hover{transform:translateY(-4px);box-shadow:var(--sh2)}.follow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;padding:clamp(28px,4vw,48px);border-radius:28px;background:var(--card);box-shadow:var(--sh2);background-image:radial-gradient(120% 140% at 100% 0,rgb(217 45 138/.10),transparent 55%)}.follow p{margin:0;color:var(--soft)}@media(max-width:700px){.follow{grid-template-columns:1fr}}
+.clients{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:24px}
+.clients a{display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:96px;padding:20px 24px;border-radius:18px;background:var(--card);box-shadow:var(--sh);text-decoration:none;position:relative;overflow:hidden;transition:transform .2s}.clients a:hover{transform:translateY(-3px)}
+.clients a::before{content:"";position:absolute;left:0;top:0;bottom:0;width:0;}.clients b{font:400 23px Questrial,sans-serif;color:var(--hd);display:flex;align-items:center;gap:10px}.clients b::before{content:"";width:14px;height:16px;background:var(--c);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}.clients span{color:var(--soft);font-size:14px;padding-left:24px}
+@media(max-width:900px){.clients{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:440px){.clients{grid-template-columns:1fr}}
+.tile p{color:var(--soft);font-size:16px;margin:0 0 14px}.tile span{margin-top:auto;font-weight:600;color:var(--acc)}
+</style>
+<section data-view="beyond-the-bio">
+<style>
+.bio3{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:22px}
+@media(max-width:900px){.bio3{grid-template-columns:1fr}}
+.bio3>div{border-radius:24px;padding:34px;background:var(--card);box-shadow:var(--sh)}
+.bio3>div:first-child{background:linear-gradient(150deg,#a7b092,#8a9474);color:#16152f}.bio3>div:first-child h3{color:#16152f}
+.bio3 ul{padding:0;margin:0;list-style:none;display:grid;gap:10px}.bio3 li{display:flex;gap:12px;align-items:center;font-weight:600}
+</style>
+<div class="ocean pagehead"><div class="wrap"><div><div class="kicker">Beyond the Bio</div><h1>The simple things matter most.</h1><p class="lead">For all the strategy and problem-solving, what brings me the most joy is cooking for people, creating space for connection and being with my son.</p></div><img class="mark" src="/assets/turtle.png" alt=""></div>
+<div class="waves"><svg viewBox="0 0 2880 160" preserveAspectRatio="none"><use href="#wv" fill="#00aae9"/></svg><svg viewBox="0 0 2880 160" preserveAspectRatio="none"><use href="#wv" fill="#939d7e"/></svg><svg viewBox="0 0 2880 160" preserveAspectRatio="none"><use href="#wv" style="fill:var(--bg)"/></svg></div></div>
+<div class="band"><div class="wrap"><div class="bio3">
+ <div><h3>Everyday Preston</h3><p>My ideal day mixes meaningful work, time with my son and connection with people who matter. I stay grounded through relationships: family, friends and the moments that pull me back to what’s real.</p><p style="margin:0">I think best when I’m cooking, hosting, building things or outside here in Utah.</p></div>
+ <div><h3>Fuel for Thought</h3><p>The non-fiction books, podcasts and articles shaping how I think about leadership, finance and the future.</p><p style="color:var(--soft);font-size:15px;margin:0">Reading list coming soon.</p></div>
+ <div><h3>Core values</h3><ul><li><span class="hex" style="background:var(--cy)"></span>Integrity</li><li><span class="hex" style="background:var(--mg)"></span>Kindness</li><li><span class="hex" style="background:var(--or)"></span>Service</li><li><span class="hex" style="background:var(--sage)"></span>Growth</li><li><span class="hex" style="background:var(--navy)"></span>Courage</li><li><span class="hex" style="background:var(--cy)"></span>Curiosity</li></ul></div>
+</div></div></div>
+</section>
+</main>
+
+<style>
+footer{position:relative;background:linear-gradient(175deg,#1c1a55,#0f0d33);color:#cfcde8;padding:150px 0 40px;overflow:hidden}
+footer .waves{top:0;bottom:auto;height:110px;transform:scaleY(-1)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:40px 32px;align-items:start}
+.fgrid img{height:38px;display:block}.fgrid .tag{font-family:Questrial;color:#fff;font-size:22px;line-height:1.35;margin:20px 0 0;max-width:24ch}
+.fgrid h4{margin:4px 0 14px;font:600 15px Figtree,system-ui,sans-serif;color:#fff}
+.fgrid ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.fgrid li a{display:inline-flex;align-items:center;gap:10px;min-height:40px;color:#cfcde8;text-decoration:none}.fgrid li a:hover{color:#fff}
+.fgrid .soc a{display:inline-flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border-radius:999px;background:rgb(255 255 255/.08);color:#fff;text-decoration:none;font-weight:600;margin-bottom:10px}
+.fgrid .soc a span.ic{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--or),var(--mg))}
+.fgrid .soc a:hover{background:rgb(255 255 255/.14)}
+.fbase{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;border-top:1px solid rgb(255 255 255/.12);margin-top:48px;padding-top:22px;font-size:14px;color:#a3a1c9}
+@media(max-width:960px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid>div:first-child{grid-column:1/-1}}
+@media(max-width:480px){.fgrid{grid-template-columns:1fr}}
+</style>
+<footer>
+ <div class="waves"><svg viewBox="0 0 2880 160" preserveAspectRatio="none"><use href="#wv" fill="#00aae9"/></svg><svg viewBox="0 0 2880 160" preserveAspectRatio="none"><use href="#wv" fill="#939d7e"/></svg><svg viewBox="0 0 2880 160" preserveAspectRatio="none"><use href="#wv" style="fill:var(--bg)"/></svg></div>
+ <div class="wrap">
+  <div class="fgrid">
+   <div><img src="/assets/logo-white.png" alt="Preston Brimley"><p class="tag">Building people, empowering growth, creating communities that rise together.</p></div>
+   <nav aria-label="Footer"><h4>Explore</h4><ul><li><a href="/meet-preston/">Meet Preston</a></li><li><a href="/work-in-motion/">Work in Motion</a></li><li><a href="/beyond-the-bio/">Beyond the Bio</a></li><li><a href="/the-loop/">The Loop</a></li></ul></nav>
+   <div><h4>Work with me</h4><ul><li><a href="/consulting/">Leadership &amp; culture consulting</a></li><li><a href="/work-in-motion/">Speaking</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+   <div class="soc"><h4>Follow along</h4><a href="https://www.instagram.com/prestonbrimley/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>@prestonbrimley</a><br><a href="mailto:preston@prestonbrimley.com"><span class="ic" style="background:var(--navy)"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span>Email Preston</a></div>
+  </div>
+  <div class="fbase"><span>© 2026 PTB Group, DBA Preston Brimley. All rights reserved.</span><span>Sandy, Utah</span></div>
+ </div>
+</footer>
+
+<script>
+{
+const nav=document.getElementById('nav'),menu=document.getElementById('menu'),here=location.pathname.replace(/index\.html$/,'');
+document.querySelectorAll('#nav a').forEach(a=>{if(a.getAttribute('href')===here)a.setAttribute('aria-current','page')});
+menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+const chips=document.getElementById('chips'),list=document.getElementById('posts');
+if(list){
+const posts=[
+ {t:'From Innovation to Infrastructure: What Will Really Define Fintech in 2026',c:'FinTech',x:'Agentic AI and embedded finance are becoming core infrastructure. The winners won’t be the fastest; they’ll be the ones who built systems designed to last.',s:'Published'},
+ {t:'Scaling AI in Fintech: The Real Work Starts After the Pilot',c:'FinTech',x:'Most organizations don’t struggle with ambition or tooling. They struggle with governance. The advantage isn’t deploying AI first, it’s scaling it responsibly.',s:'Published'},
+ {t:'Culture Is the Real Infrastructure',c:'Leadership',x:'AI pilots stall when employees fear they’re building their own replacement. Why trust, not tooling, turns technology into durable value.',s:'Coming soon'},
+ {t:'Calm Is a Leadership Skill',c:'Leadership',x:'In finance, the leader who stays grounded under pressure gives everyone else room to think clearly.',s:'Coming soon'},
+ {t:'Why Community Banks Have the Advantage in the AI Era',c:'FinTech',x:'Relationships, trust and local knowledge are the assets big tech can’t copy.',s:'Coming soon'},
+ {t:'The Other 75% of the World',c:'World',x:'While the AI race dominates headlines, most of the world is still coming online. That’s the overlooked opportunity, if we build responsibly.',s:'Coming soon'}];
+const art={FinTech:'linear-gradient(135deg,#00aae9,#33307e)',Leadership:'linear-gradient(135deg,#d92d8a,#33307e)',World:'linear-gradient(135deg,#e16e38,#939d7e)'},cats=['All','FinTech','Leadership','World'];
+const esc=s=>s.replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));let cur='All';
+function draw(){chips.innerHTML=cats.map(c=>`<button type="button" aria-pressed="${c===cur}" data-c="${c}">${c}</button>`).join('');
+list.innerHTML=posts.filter(p=>cur==='All'||p.c===cur).map(p=>`<article class="post"><div class="art" style="background:${art[p.c]}"></div><div class="in"><small>${esc(p.c)}</small><span class="st ${p.s==='Published'?'pub':''}">${esc(p.s)}</span><h3>${esc(p.t)}</h3><p>${esc(p.x)}</p></div></article>`).join('')}
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.c;draw()}});draw();}
+}
+</script>
+</body>
+</html>
